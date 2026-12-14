@@ -1,0 +1,12 @@
+Source: ros-lyrical-qrb-ros-nn-inference
+Section: misc
+Priority: optional
+Maintainer: Na Song <nasong@qti.qualcomm.com>
+Build-Depends: debhelper-compat(=13), ros-lyrical-ament-cmake-auto, ros-lyrical-ament-lint-auto <!nocheck>, ros-lyrical-ament-lint-common <!nocheck>, ros-lyrical-qrb-inference-manager, ros-lyrical-qrb-ros-tensor-list-msgs, ros-lyrical-rclcpp, ros-lyrical-rclcpp-components, ros-lyrical-rcutils
+Homepage:
+Standards-Version: 3.9.2
+
+Package: ros-lyrical-qrb-ros-nn-inference
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-lyrical-qrb-inference-manager, ros-lyrical-qrb-ros-tensor-list-msgs, ros-lyrical-rclcpp, ros-lyrical-rclcpp-components, ros-lyrical-rcutils
+Description: Package for model inference
