@@ -2,11 +2,11 @@ Source: ros-lyrical-qrb-inference-manager
 Section: misc
 Priority: optional
 Maintainer: Na Song <quic_nasong@quicinc.com>
-Build-Depends: debhelper-compat(=13), libqnn-dev, libqnn1, libtensorflow-lite-c-qcom1, libtensorflow-lite-qcom-dev, ros-lyrical-ament-cmake-auto, ros-lyrical-ament-lint-auto <!nocheck>, ros-lyrical-ament-lint-common <!nocheck>
+Build-Depends: debhelper-compat(=13), libqnn-dev, libqnn1, libtensorflow-lite-c-qcom2, libtensorflow-lite-qcom-dev, ros-lyrical-ament-cmake-auto, ros-lyrical-ament-lint-auto <!nocheck>, ros-lyrical-ament-lint-common <!nocheck>
 Homepage:
 Standards-Version: 3.9.2
 
 Package: ros-lyrical-qrb-inference-manager
 Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}, libqnn-dev, libqnn1, libtensorflow-lite-c-qcom1, libtensorflow-lite-qcom-dev
+Depends: ${shlibs:Depends}, ${misc:Depends}, libqnn-dev, libqnn1, libtensorflow-lite-c-qcom2, libtensorflow-lite-qcom-dev
 Description: Dependency library of qrb_ros_nn_inference
